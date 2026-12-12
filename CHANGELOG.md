@@ -2,6 +2,14 @@
 
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.15.4](https://github.com/arlequins/beat-agent/compare/v0.15.3...v0.15.4) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** align MCP server declaration with patched runtime ([#89](https://github.com/arlequins/beat-agent/issues/89)) ([70d0991](https://github.com/arlequins/beat-agent/commit/70d0991fa76fa7ae0fec0d199e329d50f30de6b8))
+* **deps:** patch web and transitive dependencies ([#88](https://github.com/arlequins/beat-agent/issues/88)) ([5955948](https://github.com/arlequins/beat-agent/commit/5955948f2da4ce4b501ec39e8b55091f17fd62e8))
+
 ## [0.15.3](https://github.com/arlequins/beat-agent/compare/v0.15.2...v0.15.3) (2026-11-09)
 
 
