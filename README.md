@@ -1,4 +1,4 @@
-# Beat
+# Beat Agent
 
 Beat은 Arlequin을 위한 개인 비서입니다. 대화와 상담 기록, 검토된 장기 기억,
 개인 문서를 바탕으로 한국어로 답하고 문서 근거를 인용합니다. 의료·정신건강
@@ -7,6 +7,14 @@ Beat은 Arlequin을 위한 개인 비서입니다. 대화와 상담 기록, 검�
 `template-agent` v0.3.0에서 제품화했지만 저장 구조는 의도적으로 다릅니다.
 템플릿의 PostgreSQL 구현은 원본 저장소에 유지하고, Beat은 S3를 주 저장소로
 사용합니다.
+
+### 回答した時点の資料をたどれるAIアシスタント
+
+資料が更新された後も、過去の回答がどの版に基づくかを確認できるようにしました。評価に合格した知識だけを有効にし、引用ごとにバージョンを記録します。
+
+[データの保存と復元](docs/s3-primary-architecture.md) · [引用精度のテスト](packages/agent-core/src/evaluation.test.ts) · [日本語の開発実績](https://arlequins.github.io/beat/ja/) · [한국어 포트폴리오](https://arlequins.github.io/beat/ko/)
+
+**한국어** · 개인 비서의 답변과 그 답변이 참조한 문서의 버전을 연결합니다. 아래에서 저장 방식과 평가 절차를 확인할 수 있습니다.
 
 ## 핵심 구조
 
