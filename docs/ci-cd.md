@@ -193,7 +193,7 @@ send conversation content. Run `Google SSO production smoke` separately after
 Beat's Google client is configured; it verifies that the Agent OIDC flow reaches
 Google and uses the exact Beat `/auth/google/callback` bridge. The browser then
 uses the currently selected Google account, and Beat accepts only
-`tiret.rouge@gmail.com`. Workspace IDs and Google credentials are never stored
+the configured owner account. Workspace IDs and Google credentials are never stored
 in this repository's GitHub Environment.
 
 ## Failure Diagnostics
