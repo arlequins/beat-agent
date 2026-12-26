@@ -2,6 +2,14 @@
 
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.15.5](https://github.com/arlequins/beat-agent/compare/v0.15.4...v0.15.5) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** address dependency security alerts ([#92](https://github.com/arlequins/beat-agent/issues/92)) ([543a265](https://github.com/arlequins/beat-agent/commit/543a265b9e0d1d70a6f654db720b7289697d38f3))
+* **deps:** secure remaining dependencies ([#94](https://github.com/arlequins/beat-agent/issues/94)) ([3fb9afa](https://github.com/arlequins/beat-agent/commit/3fb9afaa7f56f9c38a8b49e28458286f25799eee))
+
 ## [0.15.4](https://github.com/arlequins/beat-agent/compare/v0.15.3...v0.15.4) (2026-12-12)
 
 
